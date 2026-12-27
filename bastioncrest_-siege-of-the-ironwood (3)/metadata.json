@@ -1,0 +1,6 @@
+{
+  "name": "Bastioncrest: Siege of the Ironwood",
+  "description": "A mobile-first 2D side-scrolling fantasy army tower defense game. Command Swordsmen, Archers, Mages, and Tanks to breach the Ashcrown Fortress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
